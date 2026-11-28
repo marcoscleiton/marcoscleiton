@@ -51,7 +51,7 @@ Sistema web para farmácias acompanharem clientes que compram o mesmo medicament
 API REST para gestão escolar, pensada para a escola onde trabalho. Cobre alunos, turmas, professores, disciplinas, notas, frequência e boletim com média por bimestre, com autenticação JWT.
 `Node.js` `Express` `PostgreSQL` `JWT` `bcrypt`
 
-#### 💰 [Finance Manager](https://github.com/marcoscleiton/finance-maneger)
+#### 💰 [Finance Manager](https://github.com/marcoscleiton/finance-manager)
 API REST de finanças pessoais para registrar entradas e saídas, com validação de dados e tratamento de erros.
 `Node.js` `Express` `PostgreSQL`
 
