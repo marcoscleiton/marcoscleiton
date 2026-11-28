@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marcos-cleiton-feitoza-054776222"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/marcos-cleiton-feitoza"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Fortaleza%2C%20CE-1e1b4b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Fortaleza, CE">
   <img src="https://img.shields.io/badge/Aberto%20a%20vagas%20remotas-16a34a?style=for-the-badge" alt="Aberto a vagas remotas">
 </p>
@@ -66,4 +66,4 @@ Comecei pelo **backend**, com APIs REST em Node.js, Express e PostgreSQL. Hoje t
 ## Vamos conversar
 
 Estou aberto a vagas júnior remotas, estágios e projetos em que eu possa aprender e contribuir.
-O jeito mais rápido de falar comigo é pelo [LinkedIn](https://www.linkedin.com/in/marcos-cleiton-feitoza-054776222).
+O jeito mais rápido de falar comigo é pelo [LinkedIn](https://www.linkedin.com/in/marcos-cleiton-feitoza).
