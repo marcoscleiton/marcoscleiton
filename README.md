@@ -1,62 +1,69 @@
-<h1 align="center">Olá, eu sou o Marcos 👋</h1>
-
 <p align="center">
-  💻 Desenvolvedor Full Stack em formação | React · TypeScript · Node.js · PostgreSQL<br>
-  📍 Fortaleza, CE · 🌍 Aberto a oportunidades remotas
+  <img src="./assets/banner.svg" alt="Marcos Cleiton, Desenvolvedor Full Stack em formação" width="100%">
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/marcos-cleiton-feitoza-054776222"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Fortaleza%2C%20CE-1e1b4b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Fortaleza, CE">
+  <img src="https://img.shields.io/badge/Aberto%20a%20vagas%20remotas-16a34a?style=for-the-badge" alt="Aberto a vagas remotas">
+</p>
 
-### 🧠 Sobre mim
+## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e gosto de construir software que resolve problemas reais. Meus projetos nascem de situações do dia a dia: um sistema de gestão para a escola onde trabalho e um controle de recompra para farmácias que ainda dependem de planilhas.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e construo software para problemas que vejo de perto: um sistema de gestão para a escola onde trabalho e um controle de recompra para a farmácia de um amigo, que ainda depende de planilha.
 
-Comecei pelo backend, com APIs REST em Node.js, Express e PostgreSQL, e hoje também desenvolvo o frontend com React, TypeScript e Tailwind CSS.
+Comecei pelo **backend**, com APIs REST em Node.js, Express e PostgreSQL. Hoje também desenvolvo o **frontend**, com React, TypeScript e Tailwind CSS. Minha base em **redes e suporte de TI** me ajuda a entender o que acontece entre o código e a infraestrutura.
 
-Tenho base em redes e suporte de TI, o que me ajuda a entender infraestrutura e a comunicação entre sistemas.
+- 🔭 **Agora:** construindo o backend do Controle Farma (Node.js, PostgreSQL e Prisma)
+- 🌱 **Estudando:** Prisma ORM e boas práticas de APIs REST
+- 💼 **Procurando:** minha primeira vaga como desenvolvedor júnior, remota
 
----
+## Tecnologias
 
-### 🛠️ Tecnologias
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,html,css&theme=dark" alt="React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS">
+  <br>
+  <sub><b>Frontend</b></sub>
+</p>
 
-**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres&theme=dark" alt="Node.js, Express, PostgreSQL">
+  <br>
+  <sub><b>Backend e banco de dados</b> · JWT, bcrypt</sub>
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub, Linux">
+  <br>
+  <sub><b>Ferramentas</b></sub>
+</p>
 
-**Backend**
+## Projetos em destaque
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>💊 <a href="https://github.com/marcoscleiton/Controle-Farma">Controle Farma</a></h3>
+      <p>Prevê quando cada cliente fiel de uma farmácia vai recomprar o medicamento, mostra alertas por cor e calcula quando fazer o pedido ao fornecedor.</p>
+      <p><img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></p>
+      <p><img src="https://img.shields.io/badge/frontend-pronto-16a34a?style=flat-square" alt="Frontend pronto"> <img src="https://img.shields.io/badge/backend-em%20constru%C3%A7%C3%A3o-f59e0b?style=flat-square" alt="Backend em construção"></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏫 <a href="https://github.com/marcoscleiton/sistema-escolar-api">Sistema Escolar API</a></h3>
+      <p>API REST para a escola onde trabalho: alunos, turmas, professores, notas, frequência e boletim com média por bimestre, com login via JWT.</p>
+      <p><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"></p>
+      <p><img src="https://img.shields.io/badge/backend-conclu%C3%ADdo-16a34a?style=flat-square" alt="Backend concluído"></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>💰 <a href="https://github.com/marcoscleiton/finance-manager">Finance Manager</a></h3>
+      <p>API REST de finanças pessoais para registrar entradas e saídas, com validação de dados e tratamento centralizado de erros.</p>
+      <p><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></p>
+      <p><img src="https://img.shields.io/badge/status-em%20evolu%C3%A7%C3%A3o-f59e0b?style=flat-square" alt="Em evolução"></p>
+    </td>
+  </tr>
+</table>
 
-**Ferramentas**
+## Vamos conversar
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-### 📌 Projetos em destaque
-
-#### 💊 [Controle Farma](https://github.com/marcoscleiton/Controle-Farma)
-Sistema web para farmácias acompanharem clientes que compram o mesmo medicamento com regularidade, substituindo a planilha usada hoje. Prevê a data de recompra, mostra alertas por cor e calcula quando fazer o pedido ao fornecedor.
-`React` `TypeScript` `Tailwind CSS` `Node.js` `PostgreSQL` `Prisma`
-> Frontend pronto · backend em construção
-
-#### 🏫 [Sistema Escolar API](https://github.com/marcoscleiton/sistema-escolar-api)
-API REST para gestão escolar, pensada para a escola onde trabalho. Cobre alunos, turmas, professores, disciplinas, notas, frequência e boletim com média por bimestre, com autenticação JWT.
-`Node.js` `Express` `PostgreSQL` `JWT` `bcrypt`
-
-#### 💰 [Finance Manager](https://github.com/marcoscleiton/finance-manager)
-API REST de finanças pessoais para registrar entradas e saídas, com validação de dados e tratamento de erros.
-`Node.js` `Express` `PostgreSQL`
-
----
-
-### 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-cleiton-feitoza-054776222)
+Estou aberto a vagas júnior remotas, estágios e projetos em que eu possa aprender e contribuir.
+O jeito mais rápido de falar comigo é pelo [LinkedIn](https://www.linkedin.com/in/marcos-cleiton-feitoza-054776222).
